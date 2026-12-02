@@ -54,13 +54,15 @@ cursor.UI.ImageTransparency = 1
 cursorClone.DisplayOrder = 5555
 cursorClone.UI.Visible = true
 
+local version = 1
+
 local Window = WindUI:CreateWindow({
     Title = "Obertone [v1] [release]", -- window title
     Icon = "rbxassetid://107765095938421", -- lucide icon or "rbxassetid://" or URL. optional
-    Folder = "diagen64",
+    Folder = "Obertone",
     Theme = "Amber",
     OpenButton = {
-        Title = "DIAGEN64",
+        Title = "Obertone",
         Icon = "rbxassetid://107765095938421",
         CornerRadius = UDim.new(0,16),
         StrokeThickness = 2,
